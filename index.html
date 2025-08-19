@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Tareas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Mis Tareas</h1>
+      <p class="sub">Lista personal editable</p>
+    </header>
+
+    <section class="info">
+      <p>No dejes nada pendiente : cada check cuenta</p>
+      <ul>
+        <li>Marca tus tareas completadas : cada vez que termines una tarea, márcala para visualizar tu progreso y sentir la satisfacción de cumplir tus objetivos diarios.</li>
+        <li>Revisa tu lista al final del día: analiza lo que completaste, identifica lo pendiente y planifica las tareas del día siguiente para mantener un flujo organizado.</li>
+      </ul>
+    </section>
+
+    <ul class="todo-list">
+      <li class="todo">
+        <input type="checkbox">
+        <span class="check">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="white" stroke-width="3" viewBox="0 0 24 24">
+            <path d="M5 12l5 5l10-10"/>
+          </svg>
+        </span>
+        <span class="title">Estructurar el HTML base del proyecto</span>
+        <span class="meta">Hoy</span>
+        <div class="chips">
+          <span class="chip">Frontend</span>
+        </div>
+      </li>
+
+      <li class="todo">
+        <input type="checkbox">
+        <span class="check">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="white" stroke-width="3" viewBox="0 0 24 24">
+            <path d="M5 12l5 5l10-10"/>
+          </svg>
+        </span>
+        <span class="title">Crear estilos base y variables CSS</span>
+        <span class="meta">Mañana</span>
+        <div class="chips">
+          <span class="chip">CSS</span>
+        </div>
+      </li>
+
+      <li class="todo">
+        <input type="checkbox">
+        <span class="check">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="white" stroke-width="3" viewBox="0 0 24 24">
+            <path d="M5 12l5 5l10-10"/>
+          </svg>
+        </span>
+        <span class="title">Diseñar la cabecera y tipografías</span>
+        <span class="meta">Próxima semana</span>
+        <div class="chips">
+          <span class="chip">UI</span>
+        </div>
+      </li>
+    </ul>
+
+    <section class="new-task">
+      <h2>Agregar nueva tarea </h2>
+      <form>
+        <textarea placeholder="Escribe aquí tu nueva tarea"></textarea>
+        <button type="submit" disabled>Agregar</button>
+      </form>
+    </section>
+
+    <footer>
+      <span class="hint">Tip: marca tareas con <kbd>click</kbd></span>
+      <span class="made">Hecho solo HTML y CSS</span>
+    </footer>
+  </main>
+</body>
+</html>
